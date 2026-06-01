@@ -313,11 +313,12 @@ Playlist • Dekky's
 </div>
 
 </div>
-<script src="https://cdn.jsdelivr.net/npm/twemoji@latest/dist/twemoji.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/emoji-toolkit@9.0.0/lib/js/joypixels.min.js"></script>
 
 <script>
 window.onload = () => {
-  twemoji.parse(document.body);
+  document.body.innerHTML =
+  joypixels.toImage(document.body.innerHTML);
 };
 </script>
 </body>
